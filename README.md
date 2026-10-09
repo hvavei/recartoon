@@ -1,5 +1,5 @@
 
-# recartoon简介
+## recartoon简介
 全是漫画[cartoon](https://github.com/hongchacha/cartoon)是非常棒的项目，但原作者hongchacha已无限期搁置，源文件无法在Android 12+以上的设备使用。出于个人需求和漫友诉求，接棒该项目：[cartoon](https://github.com/hongchacha/cartoon)。若产生侵权，请作者联系我，删除此项目。
 为了便于漫友区分，此项目取名：重置漫画[recartoon]，向原作者致敬[抱拳]。
 适配了Android 12及以上的所有设备，带来漫友一直心心念念的简中界面。
